@@ -15,9 +15,12 @@
 **[Hive](https://github.com/sky-is-green/hive)** — a local-first stack for memory, verification, and routing in language models. The repo holds [Splinter Memory](https://github.com/sky-is-green/hive/blob/main/splinter/SPLINTER-WHITE-PAPER.md), [The Hive Cascade](https://github.com/sky-is-green/hive/blob/main/cascade/CASCADE-PAPER.md), and HiveBench, the evaluation suite that measures both.
 [Papers below](#-papers) · [Visual companion](https://huggingface.co/spaces/SkyIsNotGreen/hive-cascade-paper).
 
-**[Scion](https://github.com/sky-is-green/scion)** — source, notes, tests, parameters, calculations and formulas behind the Scion series of LLMs I quantized and fine-tuned on rented GPUs and locally, all recorded.
+**[Scion](https://github.com/sky-is-green/scion)** — source, notes, tests, parameters, evals behind the Scion series of LLMs I quantized and fine-tuned on rented GPUs and locally, all results recorded, and open-source.
 [Scion-35B-A3B](https://huggingface.co/SkyIsNotGreen/Scion-35B-A3B) and
 [Scion-FlashNext-176B-A6B](https://huggingface.co/SkyIsNotGreen/Scion-FlashNext-176B-A6B).
+
+**[Facet](https://github.com/sky-is-green/Facet)** — source, notes, tests, parameters, and evals behind Facet series, a more traditional approach to the same questions Scion tries to answer, all results recorded and open-source.
+[Facet-Qwen4-35B-A3B](https://huggingface.co/SkyIsNotGreen/Facet-Qwen4-35B-A4B)
 
 **[PixelQR](https://github.com/sky-is-green/pixelqr)** — pixel art that becomes a real, scannable QR code.
 [Live on the site](https://sky-is-green.github.io/pixelqr/).
