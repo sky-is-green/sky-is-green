@@ -18,6 +18,10 @@
 **[Scion](https://github.com/sky-is-green/scion)** — source, notes, tests, parameters, evals behind the Scion series of LLMs I quantized and fine-tuned on rented GPUs and locally, all results recorded, and open-source.
 [Scion-35B-A3B](https://huggingface.co/SkyIsNotGreen/Scion-35B-A3B) and
 [Scion-FlashNext-176B-A6B](https://huggingface.co/SkyIsNotGreen/Scion-FlashNext-176B-A6B).
+Latest: post-hoc ternarization of Qwen4-35B-A3B — eight measured negative results, a native ternary Loom runtime, and why hard reasoning still fails:
+[write-up](https://github.com/sky-is-green/scion/tree/scion-test/qwen%204/ternary-research-2026) ·
+[HF model files](https://huggingface.co/SkyIsNotGreen/scion-qwen4-ternary-native) ·
+[HF dataset](https://huggingface.co/datasets/SkyIsNotGreen/scion-qwen4-ternary-data).
 
 **[Facet](https://github.com/sky-is-green/Facet)** — source, notes, tests, parameters, and evals behind Facet series, a more traditional approach to the same questions Scion tries to answer, all results recorded and open-source.
 [Facet-Qwen4-35B-A3B](https://huggingface.co/SkyIsNotGreen/Facet-Qwen4-35B-A4B)
